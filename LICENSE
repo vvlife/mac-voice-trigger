@@ -1,0 +1,35 @@
+mac-voice-trigger — Source-Available License
+
+Copyright (c) 2026 vvlife. All rights reserved.
+
+1. Personal use — granted free of charge
+   You may use, copy, modify and run this software for personal, educational or
+   non-commercial purposes, including on your own machine at work, provided the
+   use does not generate revenue for you or your employer from this software.
+
+2. Commercial use — paid license required
+   A commercial license is required if you or your organisation:
+   a) deploy this software for more than 5 people,
+   b) bundle it into a product or service that is sold, rented or monetised,
+   c) use it to deliver paid client work, or
+   d) provide it as part of a paid support or hosting offering.
+   See COMMERCIAL.md for terms.
+
+3. Redistribution
+   You may redistribute unmodified copies for non-commercial purposes, provided
+   this license file and the copyright notice remain intact. Redistribution of
+   modified versions, or any redistribution for commercial purposes, requires
+   prior written permission.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. Third-party components
+   This project calls edge-tts (LGPL-3.0) at runtime and uses Apple system
+   frameworks. Those components keep their own licenses; this license covers
+   only the code in this repository.

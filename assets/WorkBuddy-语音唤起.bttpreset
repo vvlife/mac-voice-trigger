@@ -1,0 +1,50 @@
+{
+  "BTTPresetName": "WorkBuddy 长按空格语音",
+  "BTTPresetUUID": "8F3C1A20-5D6E-4B7A-9C21-6E4F0A8B2D77",
+  "BTTPresetContent": [
+    {
+      "BTTAppBundleIdentifier": "BT.G",
+      "BTTAppName": "Global",
+      "BTTTriggers": [
+        {
+          "BTTTriggerType": 0,
+          "BTTTriggerClass": "BTTTriggerTypeKeyboardShortcut",
+          "BTTShortcutKeyCode": 49,
+          "BTTShortcutModifierKeys": 0,
+          "BTTTriggerOnDown": 1,
+          "BTTEnabled": 1,
+          "BTTOrder": 0,
+          "BTTLayoutIndependentChar": " ",
+          "BTTNotesInsteadOfDescription": 1,
+          "BTTNotes": "长按空格0.4s=唤起WorkBuddy+Cmd+D开始录音；松开=Cmd+D结束+等2s转文字+回车发送。Cmd+D是WorkBuddy官方语音toggle快捷键(提示气泡确认)，不依赖坐标，窗口移动也有效。需辅助功能+输入监控权限。",
+          "BTTTriggerConfig": {
+            "BTTKeyboardShortcutTapHold": true,
+            "BTTKeyboardShortcutTapHoldTime": 0.4
+          },
+          "BTTActionsToExecute": [
+            {
+              "BTTPredefinedActionType": 950,
+              "BTTPredefinedActionName": "Pass Through Original Key"
+            }
+          ],
+          "BTTActionCategoryKeyLongPress": [
+            {
+              "BTTPredefinedActionType": 172,
+              "BTTPredefinedActionName": "Run Apple Script (blocking)",
+              "BTTAdditionalConfiguration": "0",
+              "BTTInlineAppleScript": "tell application \"WorkBuddy\" to activate\ndelay 0.35\ntell application \"System Events\" to keystroke \"d\" using command down"
+            }
+          ],
+          "BTTActionCategoryKeyReleaseAfterLongPress": [
+            {
+              "BTTPredefinedActionType": 172,
+              "BTTPredefinedActionName": "Run Apple Script (blocking)",
+              "BTTAdditionalConfiguration": "0",
+              "BTTInlineAppleScript": "tell application \"WorkBuddy\" to activate\ndelay 0.25\ntell application \"System Events\" to keystroke \"d\" using command down\ndelay 2.0\ntell application \"System Events\" to key code 36"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
