@@ -1,5 +1,7 @@
 # mac-voice-trigger
 
+![mac-voice-trigger](assets/cover.png)
+
 **Push-to-talk for WorkBuddy chat — hold the mouse middle button, speak, release. The text lands in the chat box and is sent for you. Replies can be read aloud with free neural TTS.**
 
 macOS 13+ (Apple Silicon and Intel) · no subscription · no API key
